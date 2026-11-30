@@ -71,7 +71,7 @@ The application does not provide medical advice. Users should confirm medicine i
 Requirements: Node.js 20 or above.
 
 bash
-git clone https://github.com/YOUR-USERNAME/arogya-mitra.git
+git clone https://github.com/nishchitham-00/arogya-mitra.git
 
 cd arogya-mitra
 
