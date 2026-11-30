@@ -1,0 +1,21 @@
+:root{--green:#4c6f55;--dark:#31533d;--pale:#d7e4d9;--cream:#fcfaf6;--sand:#f4efe5;--edge:#e4d8c3;--muted:#827d72;--ink:#20221f}
+*{box-sizing:border-box}body{margin:0;background:#efeee9;color:var(--ink);font:15px/1.5 Arial,Helvetica,sans-serif}
+button,input,select{font:inherit}button,label{cursor:pointer}.app{width:min(100%,480px);min-height:100vh;margin:auto;background:var(--cream);padding:20px 22px 24px;box-shadow:0 0 25px #0001}
+header{display:flex;align-items:center;gap:12px;margin-bottom:18px}.logo{width:47px;height:47px;border-radius:14px;background:var(--green);color:white;display:grid;place-items:center;font-size:25px}
+header small,.eyebrow{font-size:10px;font-weight:bold;letter-spacing:1.2px;color:var(--muted)}h1{margin:0;color:var(--green);font-size:27px}.tag{margin-left:auto;background:var(--pale);color:var(--dark);border-radius:20px;padding:4px 9px;font-size:11px;font-weight:bold}
+.safety{display:flex;gap:10px;align-items:center;background:#ebe3d2;padding:13px;border-radius:14px;color:#554f45;font-size:13px}.safety b{background:#377bb5;color:white;border-radius:50%;width:20px;height:20px;text-align:center;flex:none}
+nav{display:grid;grid-template-columns:repeat(3,1fr);margin:18px -22px 22px;border-bottom:1px solid var(--edge)}
+.tab{border:0;background:transparent;color:var(--muted);padding:10px;display:flex;flex-direction:column;gap:2px;align-items:center;font-size:22px}.tab small{font-size:12px}.tab.active{color:var(--dark);border-bottom:3px solid var(--green)}
+h2{font-size:26px;line-height:1.2;margin:4px 0 8px}.muted{color:var(--muted);margin:0 0 17px}.small{font-size:13px;margin:8px 0 17px}.field-label{display:block;font-size:12px;font-weight:bold;letter-spacing:.8px;margin-bottom:7px}
+select,input{border:1px solid var(--edge);border-radius:10px;padding:10px;background:white;color:var(--ink)}#language{width:100%}
+.modes{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:16px}.mode{border:1px solid var(--edge);background:var(--sand);border-radius:14px;padding:12px 7px;font-weight:bold;color:#514d46}.mode.selected{background:var(--green);color:white;border-color:var(--green)}
+.upload{background:var(--sand);border:1px solid var(--edge);border-radius:22px;padding:23px 18px;text-align:center}.camera{width:75px;height:75px;border-radius:50%;display:grid;place-items:center;background:var(--green);color:white;font-size:32px;margin:0 auto 12px}
+.upload h3{font-size:21px;margin:0 0 7px}.upload p{color:var(--muted);font-size:14px;margin:0 auto 14px;max-width:280px}
+.action{border:0;border-radius:13px;padding:12px 14px;min-height:46px;font-weight:bold;display:flex;align-items:center;justify-content:center;text-align:center}.upload .action{width:100%;margin-top:9px}.green{background:var(--green);color:white}.pale{background:var(--pale);color:#193b29}
+#preview-area{margin-top:15px}#preview{max-width:100%;max-height:220px;object-fit:contain;border-radius:10px;background:white}.link{display:block;margin:7px auto;border:0;background:none;color:var(--dark);text-decoration:underline}
+.privacy{font-size:12px;color:#5e5a52;margin:14px 4px 18px}.panel{border:1px solid var(--edge);background:white;border-radius:17px;padding:15px}.panel-head{display:flex;align-items:center;gap:8px}.panel-head h3{font-size:16px;margin:0}.panel-head .tag{margin-left:auto}.panel p{font-size:13px;color:#5e5a52}
+.buttons{display:flex;gap:8px;flex-wrap:wrap}.buttons .action{flex:1}.warning{font-size:11px!important;color:#806b4e!important}.empty{text-align:center;color:var(--muted);padding:38px 12px}
+.entry{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px;margin:9px 0;background:var(--sand);border:1px solid var(--edge);border-radius:15px}.entry strong{display:block}.entry small{color:var(--muted)}.entry button{border:0;background:none;color:#806b4e;font-size:19px}
+.add{width:100%;margin-top:15px}footer{text-align:center;color:var(--muted);font-size:10px;padding-top:20px}
+dialog{border:0;border-radius:18px;padding:22px;width:min(92%,380px);box-shadow:0 10px 50px #0003}dialog::backdrop{background:#0006}dialog h3{margin-top:0}dialog label{display:block;font-weight:bold;font-size:13px;margin:10px 0 5px}dialog input,dialog select{width:100%}
+[hidden]{display:none!important}@media(min-width:700px){body{padding:24px 0}.app{min-height:calc(100vh - 48px);border-radius:25px}}

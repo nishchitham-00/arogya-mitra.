@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#4c6f55"><title>Arogya Mitra</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+<header><div class="logo">✚</div><div><small>VOICE-FIRST HEALTH ACCESS</small><h1>Arogya Mitra</h1></div><span class="tag">Prototype</span></header>
+<div class="safety"><b>i</b><span><strong>Not medical advice.</strong> Confirm medicine instructions with your doctor or pharmacist.</span></div>
+<nav><button class="tab active" data-tab="scan">▣<small>Scan</small></button><button class="tab" data-tab="history">◷<small>History</small></button><button class="tab" data-tab="reminders">♟<small>Reminders</small></button></nav>
+<main>
+<section id="scan" class="screen">
+<small class="eyebrow">WELCOME</small><h2>Understand your medicine, in your language.</h2>
+<p class="muted">A simple way to review printed medicine-label information with voice support.</p>
+<label class="field-label" for="language">EXPLAIN IN</label>
+<select id="language"><option value="en-IN">English</option><option value="hi-IN">हिन्दी</option><option value="kn-IN">ಕನ್ನಡ</option></select>
+<div class="modes"><button class="mode selected" data-mode="patient">● Simple patient</button><button class="mode" data-mode="pharmacist">✚ Pharmacist</button></div>
+<p id="mode-help" class="muted small">Big text and a voice that reads the explanation aloud.</p>
+<div class="upload">
+<div class="camera">📷</div><h3>Scan a medicine strip</h3>
+<p>Place the strip in good light and choose a clear photo of the printed label.</p>
+<label class="action green" for="camera">▣ Scan with camera</label><input id="camera" type="file" accept="image/*" capture="environment" hidden>
+<label class="action pale" for="gallery">▧ Upload from gallery</label><input id="gallery" type="file" accept="image/*" hidden>
+<div id="preview-area" hidden><img id="preview" alt="Selected medicine label"><button id="remove" class="link">Remove photo</button></div>
+</div>
+<p class="privacy">⬟ Photos are previewed locally only. This prototype does not upload or store them.</p>
+<div class="panel"><div class="panel-head"><h3>Explanation preview</h3><span class="tag">Demo mode</span></div>
+<p id="explanation">Choose a language and select a medicine-label photo. Real text extraction is not connected yet, so this prototype will not guess medicine details.</p>
+<div class="buttons"><button id="speak" class="action green">🔊 Read aloud</button><button id="save" class="action pale">Save to history</button></div>
+<p class="warning">Never use this demo to decide a dose, change a medicine, or replace professional advice.</p></div>
+</section>
+<section id="history" class="screen" hidden><small class="eyebrow">YOUR SAVED TEXT</small><h2>History</h2><p class="muted">Text notes only — medicine photographs are not saved.</p><div id="history-list"></div><p id="history-empty" class="empty">No saved explanations yet. Use “Save to history” on the Scan screen.</p></section>
+<section id="reminders" class="screen" hidden><small class="eyebrow">STAY ON SCHEDULE</small><h2>Reminders</h2><p class="muted">Create reminders based on instructions from your healthcare professional.</p><div id="reminder-list"></div><p id="reminder-empty" class="empty">No reminders yet. Tap Add reminder to create one.</p><button id="add" class="action green add">＋ Add reminder</button></section>
+</main>
+<footer>Made for accessible medicine information · Prototype only</footer>
+</div>
+<dialog id="dialog"><form id="reminder-form"><h3>Add a medicine reminder</h3>
+<label for="name">Reminder label</label><input id="name" required maxlength="60" placeholder="e.g. Medicine reminder">
+<label for="time">Time</label><input id="time" type="time" value="08:00" required>
+<label for="repeat">Repeat</label><select id="repeat"><option>Every day</option><option>Weekdays</option><option>Once</option></select>
+<p class="warning">This demo displays reminders in the app. It does not send phone notifications.</p>
+<div class="buttons"><button type="button" id="cancel" class="action pale">Cancel</button><button class="action green">Save reminder</button></div></form></dialog>
+<script src="app.js"></script></body></html>
