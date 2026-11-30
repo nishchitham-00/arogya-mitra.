@@ -1,40 +1,96 @@
-# Arogya Mitra
+🌿 Arogya Mitra – Your Smart Medicine Companion
+Breaking Language Barriers in Healthcare Through Technology
 
-A mobile-friendly, multilingual medicine-label assistant prototype.
+Arogya Mitra is a multilingual, voice-assisted medicine information platform designed to make medicine-label information easier to understand, especially for people who face language and accessibility barriers.
 
-## Included
-- English, Hindi and Kannada language selection
-- Simple Patient and Pharmacist modes
-- Camera/gallery image selection with local preview
-- Browser voice playback where supported
-- Text history and reminder list
-- Safety messaging and responsive mobile layout
-- No API keys required to start
+🚨 Problem Statement
 
-## Important safety limitation
-This prototype does **not** perform real OCR, identify medicines, interpret prescriptions, or provide medical advice. It previews the selected image locally; it does not upload or save the photo. Users must confirm medicine instructions with a qualified doctor or pharmacist. Reminders are displayed in the app only; no background notifications are sent.
+Many people struggle to understand medicine labels because:
 
-## Run locally
-Requires Node.js 20+.
-```bash
+Medicine instructions are often difficult to understand.
+Language barriers create confusion.
+Elderly people may struggle with small printed text.
+Misunderstanding instructions can lead to medication errors.
+Access to pharmacists and healthcare guidance may be limited.
+💡 Our Solution
+
+Arogya Mitra aims to simplify medicine information through an accessible digital platform.
+
+Users can select a medicine image, choose their preferred language and access voice-assisted information.
+
+Our vision is to make medicine information easier to access for everyone.
+
+✨ Key Features
+📷 Medicine Image Selection: Select medicine-label images using a camera or gallery.
+🌍 Multilingual Interface: English, Hindi and Kannada.
+🔊 Voice Assistance: Listen to available explanations using browser speech support.
+👨‍⚕️ Dual Modes: Simple Patient Mode and Pharmacist Mode.
+📋 History: Keep track of text notes during the session.
+⏰ Medicine Reminders: Create and manage reminder entries.
+📱 Responsive Design: Designed for mobile-friendly access.
+⚙️ How It Works
+Open the Arogya Mitra application.
+Select your preferred language.
+Choose Patient Mode or Pharmacist Mode.
+Select a medicine-label image.
+Access the explanation preview.
+Use the voice feature to listen.
+Save a text note or create a reminder.
+🛠️ Technology Stack
+Technology	Purpose
+HTML5	Application structure
+CSS3	User interface and styling
+JavaScript	Application functionality
+Node.js	Local application server
+Web Speech API	Voice playback
+GitHub	Source code management
+🎯 Target Users
+Elderly people
+Rural communities
+People with language barriers
+Patients and caregivers
+Pharmacists
+🔮 Future Scope
+AI-powered medicine-label recognition using OCR.
+Real-time translation into regional languages.
+AI-assisted medicine information explanations.
+Secure patient profiles.
+Actual scheduled phone notifications.
+Integration with verified healthcare information sources.
+Improved accessibility for visually impaired users.
+⚠️ Current Prototype Limitations
+
+This repository contains an early-stage functional frontend prototype.
+
+Automatic OCR, medicine identification, AI-generated explanations, backend storage and phone notifications are not implemented yet.
+
+The application does not provide medical advice. Users should confirm medicine instructions with qualified healthcare professionals.
+
+🚀 Installation and Setup
+
+Requirements: Node.js 20 or above.
+
+bash
+git clone https://github.com/YOUR-USERNAME/arogya-mitra.git
+
+cd arogya-mitra
+
 npm start
-```
-Open http://localhost:3000
 
-## Run with Docker
-```bash
+
+Open your browser and visit:
+
+http://localhost:3000
+
+Alternatively, use Docker:
+
+bash
 docker compose up --build
-```
-Open http://localhost:3000. Stop with Ctrl+C or run `docker compose down`.
 
-## Upload to GitHub
-1. Create a public repository named `arogya-mitra`.
-2. Extract this ZIP.
-3. Upload the contents of the `arogya-mitra` folder to the repository root.
-4. Commit and confirm `docker-compose.yml`, `Dockerfile`, `server.js` and `public/` are visible.
+🌱 Our Vision
 
-## Demo flow
-Choose a language, switch modes, select an image, use Read aloud, save a text note, and add a reminder.
+We believe healthcare information should be understandable, accessible and available in every language.
 
-## Next development step
-Connect OCR and translation through a secure backend. Keep keys server-side, show extracted text for user review, and never guess missing dosage or safety information.
+Arogya Mitra – Making Healthcare Understandable for Everyone.
+
+Built as a healthcare accessibility innovation project for the hackathon.
